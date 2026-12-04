@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "תומלל ללא עיבוד משלים",
     "filePostProcessFailed": "העיבוד המשלים לא הסתיים, ולכן התמלול נשמר כפי שהוא.",
     "fileTranscriptionFailedTitle": "תמלול הקובץ נכשל",
+    "fileUnreadableTitle": "לא ניתן לקרוא את השמע",
+    "fileUnreadable": "Handy לא הצליח לחלץ שמע מהקבצים האלה. ייתכן שהם פגומים או בפורמט ש-Handy לא יכול לקרוא.",
     "transcriptionFailedTitle": "התמלול נכשל"
   },
   "notices": {

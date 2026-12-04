@@ -10,6 +10,7 @@ pub mod cli;
 mod clipboard;
 mod commands;
 pub mod engine_supervisor;
+mod file_intake;
 mod helpers;
 mod input;
 mod language_detection;
@@ -45,12 +46,14 @@ pub use utils::env_flag_enabled;
 #[cfg(target_os = "linux")]
 pub use utils::{disable_gamescope_wsi_layer, gamescope_wsi_disabled_by_handy};
 
+use clap::Parser;
 use env_filter::Builder as EnvFilterBuilder;
 use managers::audio::AudioRecordingManager;
 use managers::history::HistoryManager;
 use managers::model::ModelManager;
 use managers::transcription::TranscriptionManager;
 use managers::transcription_jobs::TranscriptionJobManager;
+use std::path::Path;
 use std::sync::atomic::{AtomicBool, AtomicU8, Ordering};
 use std::sync::Arc;
 use tauri::image::Image;
@@ -227,6 +230,7 @@ fn initialize_core_logic(app_handle: &AppHandle) {
     app_handle.manage(history_manager.clone());
     app_handle.manage(tray::TrayState::new());
     app_handle.manage(TranscriptionJobManager::new(app_handle));
+    file_intake::start(app_handle);
 
     // Note: Shortcuts are NOT initialized here.
     // The frontend is responsible for calling the `initialize_shortcuts` command
@@ -910,8 +914,16 @@ pub fn run(cli_args: CliArgs) {
     // app is already open, so skip it in headless mode and run a standalone
     // instance instead.
     if !headless_mode {
-        builder = builder.plugin(tauri_plugin_single_instance::init(|app, args, _cwd| {
-            if args.iter().any(|a| a == "--toggle-transcription") {
+        builder = builder.plugin(tauri_plugin_single_instance::init(|app, args, cwd| {
+            // Parsed, not matched, since paths may contain anything. A parse
+            // failure (e.g. a flag from another Handy version) falls through
+            // to the flag checks below.
+            let files = CliArgs::try_parse_from(&args)
+                .map(|forwarded| forwarded.transcribe)
+                .unwrap_or_default();
+            if !files.is_empty() {
+                file_intake::submit(app, &files, Some(Path::new(&cwd)));
+            } else if args.iter().any(|a| a == "--toggle-transcription") {
                 signal_handle::send_transcription_input(app, "transcribe", "CLI");
             } else if args.iter().any(|a| a == "--toggle-post-process") {
                 signal_handle::send_transcription_input(app, "transcribe_with_post_process", "CLI");
@@ -949,6 +961,7 @@ pub fn run(cli_args: CliArgs) {
         ))
         .manage(cli_args.clone())
         .manage(notices::NoticeStore::default())
+        .manage(file_intake::FileIntake::new())
         .setup(move |app| {
             #[cfg(target_os = "windows")]
             log::info!(
@@ -1149,6 +1162,12 @@ pub fn run(cli_args: CliArgs) {
             let tray_available = settings.show_tray_icon && !cli_args.no_tray;
             if should_force_show || !should_hide || !tray_available {
                 show_main_window(&app_handle);
+            }
+
+            // Handy wasn't running, so no single-instance callback handled this.
+            if !cli_args.transcribe.is_empty() {
+                let cwd = std::env::current_dir().ok();
+                file_intake::submit(&app_handle, &cli_args.transcribe, cwd.as_deref());
             }
 
             // Handy wasn't running, so no single-instance callback handles this flag; do it here (#2554).

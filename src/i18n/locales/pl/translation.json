@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Przetranskrybowano bez postprocesu",
     "filePostProcessFailed": "Postproces nie został ukończony, więc transkrypcja została zapisana bez zmian.",
     "fileTranscriptionFailedTitle": "Transkrypcja pliku nie powiodła się",
+    "fileUnreadableTitle": "Nie można odczytać dźwięku",
+    "fileUnreadable": "Handy nie mógł odczytać dźwięku z tych plików. Mogą być uszkodzone lub w formacie, którego Handy nie obsługuje.",
     "transcriptionFailedTitle": "Transkrypcja nie powiodła się"
   },
   "notices": {

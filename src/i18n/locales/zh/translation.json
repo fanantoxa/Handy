@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "已转录，未经后处理",
     "filePostProcessFailed": "后处理未完成，因此按原样保存转录内容。",
     "fileTranscriptionFailedTitle": "文件转录失败",
+    "fileUnreadableTitle": "无法读取音频",
+    "fileUnreadable": "Handy 无法从这些文件中提取音频。文件可能已损坏，或格式不受 Handy 支持。",
     "transcriptionFailedTitle": "转录失败"
   },
   "notices": {

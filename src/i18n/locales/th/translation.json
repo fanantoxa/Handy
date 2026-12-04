@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "ถอดเสียงโดยไม่มีการปรับแต่งข้อความ",
     "filePostProcessFailed": "การปรับแต่งข้อความไม่เสร็จสมบูรณ์ จึงบันทึกข้อความที่ถอดได้ตามเดิม",
     "fileTranscriptionFailedTitle": "ถอดเสียงไฟล์ไม่สำเร็จ",
+    "fileUnreadableTitle": "อ่านเสียงไม่ได้",
+    "fileUnreadable": "Handy ไม่สามารถดึงเสียงจากไฟล์เหล่านี้ได้ ไฟล์อาจเสียหายหรืออยู่ในรูปแบบที่ Handy อ่านไม่ได้",
     "transcriptionFailedTitle": "ถอดเสียงไม่สำเร็จ"
   },
   "notices": {

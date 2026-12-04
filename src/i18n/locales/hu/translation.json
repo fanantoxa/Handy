@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Átírva utófeldolgozás nélkül",
     "filePostProcessFailed": "Az utófeldolgozás nem fejeződött be, ezért az eredeti átirat lett mentve.",
     "fileTranscriptionFailedTitle": "A fájl átírása sikertelen",
+    "fileUnreadableTitle": "A hang nem olvasható",
+    "fileUnreadable": "A Handy nem tudott hangot kinyerni ezekből a fájlokból. Lehet, hogy sérültek, vagy olyan formátumúak, amelyet a Handy nem tud olvasni.",
     "transcriptionFailedTitle": "Az átírás sikertelen"
   },
   "notices": {

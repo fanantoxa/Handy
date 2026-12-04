@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "نُسخ بدون معالجة لاحقة",
     "filePostProcessFailed": "لم تكتمل المعالجة اللاحقة، لذا حُفظ النص المنسوخ كما هو.",
     "fileTranscriptionFailedTitle": "فشل التفريغ النصي للملف",
+    "fileUnreadableTitle": "تعذّرت قراءة الصوت",
+    "fileUnreadable": "لم يتمكن Handy من استخراج الصوت من هذه الملفات. قد تكون تالفة أو بتنسيق لا يستطيع Handy قراءته.",
     "transcriptionFailedTitle": "فشل التفريغ النصي"
   },
   "notices": {

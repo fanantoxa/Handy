@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "पोस्ट प्रोसेस के बिना ट्रांसक्राइब किया गया",
     "filePostProcessFailed": "पोस्ट प्रोसेस पूरा नहीं हुआ, इसलिए ट्रांसक्रिप्ट जैसा था वैसा ही सहेजा गया।",
     "fileTranscriptionFailedTitle": "फ़ाइल का ट्रांसक्रिप्शन नहीं हो सका",
+    "fileUnreadableTitle": "ऑडियो पढ़ा नहीं जा सका",
+    "fileUnreadable": "Handy इन फ़ाइलों से ऑडियो नहीं निकाल सका। हो सकता है वे खराब हों या ऐसे फ़ॉर्मैट में हों जिसे Handy पढ़ नहीं सकता।",
     "transcriptionFailedTitle": "ट्रांसक्रिप्शन नहीं हो सका"
   },
   "notices": {

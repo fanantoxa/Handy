@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Transcrit sense postprocessament",
     "filePostProcessFailed": "El postprocessament no ha acabat, així que la transcripció s'ha desat tal qual.",
     "fileTranscriptionFailedTitle": "La transcripció del fitxer ha fallat",
+    "fileUnreadableTitle": "No s'ha pogut llegir l'àudio",
+    "fileUnreadable": "Handy no ha pogut extreure l'àudio d'aquests fitxers. Potser estan malmesos o en un format que Handy no pot llegir.",
     "transcriptionFailedTitle": "La transcripció ha fallat"
   },
   "notices": {

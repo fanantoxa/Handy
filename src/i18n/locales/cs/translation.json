@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Přepsáno bez následného zpracování",
     "filePostProcessFailed": "Následné zpracování se nedokončilo, takže byl přepis uložen beze změn.",
     "fileTranscriptionFailedTitle": "Přepis souboru selhal",
+    "fileUnreadableTitle": "Zvuk nelze přečíst",
+    "fileUnreadable": "Handy z těchto souborů nedokázal získat zvuk. Mohou být poškozené nebo ve formátu, který Handy neumí přečíst.",
     "transcriptionFailedTitle": "Přepis selhal"
   },
   "notices": {

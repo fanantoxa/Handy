@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Транскрибирано без постобработка",
     "filePostProcessFailed": "Постобработката не завърши, затова транскрипцията беше запазена без промени.",
     "fileTranscriptionFailedTitle": "Неуспешна транскрипция на файла",
+    "fileUnreadableTitle": "Звукът не може да бъде прочетен",
+    "fileUnreadable": "Handy не успя да извлече звук от тези файлове. Възможно е да са повредени или във формат, който Handy не може да чете.",
     "transcriptionFailedTitle": "Неуспешна транскрипция"
   },
   "notices": {

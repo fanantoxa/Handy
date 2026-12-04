@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Transkriberat utan efterbearbetning",
     "filePostProcessFailed": "Efterbearbetningen slutfördes inte, så transkriptionen sparades som den är.",
     "fileTranscriptionFailedTitle": "Transkriptionen av filen misslyckades",
+    "fileUnreadableTitle": "Kunde inte läsa ljud",
+    "fileUnreadable": "Handy kunde inte hämta ljud från de här filerna. De kan vara skadade eller i ett format som Handy inte kan läsa.",
     "transcriptionFailedTitle": "Transkriptionen misslyckades"
   },
   "notices": {

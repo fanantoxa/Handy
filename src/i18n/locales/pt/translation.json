@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Transcrito sem pós-processamento",
     "filePostProcessFailed": "O pós-processamento não terminou, então a transcrição foi salva como está.",
     "fileTranscriptionFailedTitle": "Falha na transcrição do arquivo",
+    "fileUnreadableTitle": "Não Foi Possível Ler o Áudio",
+    "fileUnreadable": "O Handy não conseguiu extrair o áudio destes arquivos. Eles podem estar danificados ou em um formato que o Handy não consegue ler.",
     "transcriptionFailedTitle": "Falha na transcrição"
   },
   "notices": {

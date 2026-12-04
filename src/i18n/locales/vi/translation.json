@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Đã chép lời không qua xử lý sau",
     "filePostProcessFailed": "Xử lý sau chưa hoàn tất nên bản chép lời được lưu nguyên trạng.",
     "fileTranscriptionFailedTitle": "Phiên âm tệp thất bại",
+    "fileUnreadableTitle": "Không Đọc Được Âm Thanh",
+    "fileUnreadable": "Handy không thể lấy âm thanh từ các tệp này. Tệp có thể bị hỏng hoặc ở định dạng Handy không đọc được.",
     "transcriptionFailedTitle": "Phiên âm thất bại"
   },
   "notices": {

@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Getranscribeerd zonder naverwerking",
     "filePostProcessFailed": "De naverwerking is niet voltooid, dus de transcriptie is ongewijzigd opgeslagen.",
     "fileTranscriptionFailedTitle": "Transcriptie van bestand mislukt",
+    "fileUnreadableTitle": "Audio niet leesbaar",
+    "fileUnreadable": "Handy kon geen audio uit deze bestanden halen. Ze zijn mogelijk beschadigd of in een formaat dat Handy niet kan lezen.",
     "transcriptionFailedTitle": "Transcriptie mislukt"
   },
   "notices": {

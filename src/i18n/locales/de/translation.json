@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Ohne Nachbearbeitung transkribiert",
     "filePostProcessFailed": "Die Nachbearbeitung wurde nicht abgeschlossen, daher wurde das Transkript unverändert gespeichert.",
     "fileTranscriptionFailedTitle": "Dateitranskription fehlgeschlagen",
+    "fileUnreadableTitle": "Audio nicht lesbar",
+    "fileUnreadable": "Handy konnte aus diesen Dateien keinen Ton lesen. Sie sind möglicherweise beschädigt oder in einem Format, das Handy nicht lesen kann.",
     "transcriptionFailedTitle": "Transkription fehlgeschlagen"
   },
   "notices": {

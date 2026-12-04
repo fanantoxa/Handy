@@ -27,6 +27,12 @@ pub struct CliArgs {
     #[arg(long)]
     pub cancel: bool,
 
+    /// Transcribe these audio or video files into History (sent to the
+    /// running instance, or handled once Handy has launched). Also accepts
+    /// file:// URIs. Unlike --transcribe-file, this uses the app.
+    #[arg(long, value_name = "PATH", num_args = 1..)]
+    pub transcribe: Vec<PathBuf>,
+
     /// Enable debug mode with verbose logging
     #[arg(long)]
     pub debug: bool,

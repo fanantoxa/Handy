@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Расшифровано без постобработки",
     "filePostProcessFailed": "Постобработка не завершилась, поэтому расшифровка сохранена как есть.",
     "fileTranscriptionFailedTitle": "Ошибка транскрипции файла",
+    "fileUnreadableTitle": "Не удалось прочитать звук",
+    "fileUnreadable": "Handy не смог извлечь звук из этих файлов. Возможно, они повреждены или в формате, который Handy не умеет читать.",
     "transcriptionFailedTitle": "Ошибка транскрипции"
   },
   "notices": {

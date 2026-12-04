@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Transcribed Without Post-Processing",
     "filePostProcessFailed": "Post Process didn't finish, so the transcript was saved as is.",
     "fileTranscriptionFailedTitle": "File Transcription Failed",
+    "fileUnreadableTitle": "Couldn't Read Audio",
+    "fileUnreadable": "Handy couldn't get audio out of these files. They may be damaged or in a format Handy can't read.",
     "transcriptionFailedTitle": "Transcription Failed"
   },
   "notices": {

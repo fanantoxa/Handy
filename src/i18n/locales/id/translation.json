@@ -957,6 +957,8 @@
     "filePostProcessFailedTitle": "Ditranskripsi Tanpa Pascaproses",
     "filePostProcessFailed": "Pascaproses tidak selesai, jadi transkrip disimpan apa adanya.",
     "fileTranscriptionFailedTitle": "Transkripsi File Gagal",
+    "fileUnreadableTitle": "Tidak Dapat Membaca Audio",
+    "fileUnreadable": "Handy tidak dapat mengambil audio dari file ini. File mungkin rusak atau dalam format yang tidak dapat dibaca Handy.",
     "transcriptionFailedTitle": "Transkripsi Gagal"
   },
   "notices": {
