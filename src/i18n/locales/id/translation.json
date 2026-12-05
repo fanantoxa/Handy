@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Pintasan diblokir oleh Secure Input",
     "language": "Bahasa",
     "autoLanguage": "Otomatis",
-    "otherLanguages": "Bahasa Lain"
+    "otherLanguages": "Bahasa Lain",
+    "extractTextWithHandy": "Ekstrak teks dengan Handy"
   },
   "sidebar": {
     "general": "Umum",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Mulai dalam Keadaan Tersembunyi",
         "description": "Jalankan ke baki sistem tanpa membuka jendela."
+      },
+      "contextMenu": {
+        "label": "Tampilkan di Menu Klik Kanan",
+        "description": "Menambahkan “Ekstrak teks dengan Handy” ke menu klik kanan file audio dan video.",
+        "macHint": "Di Finder, ada di Tindakan Cepat. Jika tidak ada, pilih Tindakan Cepat → Sesuaikan… lalu aktifkan.",
+        "linuxHint": "Berfungsi di GNOME Files (di bawah Skrip), Dolphin, Nemo, dan Thunar."
       },
       "autostart": {
         "label": "Jalankan saat Komputer Dinyalakan",

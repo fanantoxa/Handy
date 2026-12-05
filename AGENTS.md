@@ -66,6 +66,8 @@ Handy is a cross-platform desktop speech-to-text application built with Tauri 2.
   - `vad/` - Voice Activity Detection (Silero VAD)
 - `commands/` - Tauri command handlers for frontend communication
 - `cli.rs` - CLI argument definitions (clap derive)
+- `file_intake.rs` - Queues files sent with `--transcribe` (CLI, context menu, macOS Open With) into History
+- `context_menu/` - "Extract text with Handy" in the file manager's right-click menu, per OS, driven by a setting
 - `shortcut.rs` - Global keyboard shortcut handling
 - `settings.rs` - Application settings management
 - `notices.rs` - Reports background errors to the user (see [Error notices](#error-notices))

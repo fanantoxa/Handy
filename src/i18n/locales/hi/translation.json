@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Secure Input ने शॉर्टकट ब्लॉक किए हैं",
     "language": "भाषा",
     "autoLanguage": "ऑटो",
-    "otherLanguages": "अन्य भाषाएँ"
+    "otherLanguages": "अन्य भाषाएँ",
+    "extractTextWithHandy": "Handy से टेक्स्ट निकालें"
   },
   "sidebar": {
     "general": "सामान्य",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "छिपाकर शुरू करें",
         "description": "विंडो खोले बिना सिस्टम ट्रे में लॉन्च करें."
+      },
+      "contextMenu": {
+        "label": "राइट-क्लिक मेनू में दिखाएँ",
+        "description": "ऑडियो और वीडियो फ़ाइलों के राइट-क्लिक मेनू में “Handy से टेक्स्ट निकालें” जोड़ता है।",
+        "macHint": "Finder में यह क्विक ऐक्शन में है। अगर यह न दिखे, तो क्विक ऐक्शन → कस्टमाइज़ करें… चुनें और इसे चालू करें।",
+        "linuxHint": "GNOME Files (स्क्रिप्ट्स के अंतर्गत), Dolphin, Nemo और Thunar में काम करता है।"
       },
       "autostart": {
         "label": "स्टार्टअप पर लॉन्च करें",

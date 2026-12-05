@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Atalhos bloqueados pelo Secure Input",
     "language": "Idioma",
     "autoLanguage": "Automático",
-    "otherLanguages": "Outros idiomas"
+    "otherLanguages": "Outros idiomas",
+    "extractTextWithHandy": "Extrair texto com o Handy"
   },
   "sidebar": {
     "general": "Geral",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Iniciar Oculto",
         "description": "Iniciar na bandeja do sistema sem abrir a janela."
+      },
+      "contextMenu": {
+        "label": "Mostrar no Menu de Contexto",
+        "description": "Adiciona “Extrair texto com o Handy” ao menu de contexto de arquivos de áudio e vídeo.",
+        "macHint": "No Finder, fica em Ações Rápidas. Se não aparecer, escolha Ações Rápidas → Personalizar… e ative.",
+        "linuxHint": "Funciona no GNOME Arquivos (em Scripts), Dolphin, Nemo e Thunar."
       },
       "autostart": {
         "label": "Iniciar na Inicialização",

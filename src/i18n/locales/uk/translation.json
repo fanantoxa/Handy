@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Комбінації клавіш заблоковано Secure Input",
     "language": "Мова",
     "autoLanguage": "Авто",
-    "otherLanguages": "Інші мови"
+    "otherLanguages": "Інші мови",
+    "extractTextWithHandy": "Витягти текст за допомогою Handy"
   },
   "sidebar": {
     "general": "Загальні",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Запуск у фоні",
         "description": "Запускати в системному треї без відкриття вікна"
+      },
+      "contextMenu": {
+        "label": "Показувати в контекстному меню",
+        "description": "Додає «Витягти текст за допомогою Handy» до контекстного меню аудіо- та відеофайлів.",
+        "macHint": "У Finder цей пункт у «Швидких діях». Якщо його немає, виберіть «Швидкі дії» → «Налаштувати…» й увімкніть його.",
+        "linuxHint": "Працює у GNOME Файли (у розділі «Скрипти»), Dolphin, Nemo і Thunar."
       },
       "autostart": {
         "label": "Запуск при старті системи",

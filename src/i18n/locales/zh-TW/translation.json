@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ 快捷鍵被 Secure Input 阻擋",
     "language": "語言",
     "autoLanguage": "自動",
-    "otherLanguages": "其他語言"
+    "otherLanguages": "其他語言",
+    "extractTextWithHandy": "用 Handy 擷取文字"
   },
   "sidebar": {
     "general": "一般",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "隱藏啟動",
         "description": "啟動至系統匣而不開啟視窗"
+      },
+      "contextMenu": {
+        "label": "在右鍵選單中顯示",
+        "description": "在音訊和影片檔案的右鍵選單中加入「用 Handy 擷取文字」。",
+        "macHint": "在 Finder 中，它位於「快速動作」下。若找不到，請選擇「快速動作」→「自訂⋯」並將其開啟。",
+        "linuxHint": "適用於 GNOME 檔案（位於「指令稿」下）、Dolphin、Nemo 和 Thunar。"
       },
       "autostart": {
         "label": "開機啟動",

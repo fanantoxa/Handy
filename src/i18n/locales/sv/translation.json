@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Kortkommandon blockeras av Secure Input",
     "language": "Språk",
     "autoLanguage": "Automatiskt",
-    "otherLanguages": "Andra språk"
+    "otherLanguages": "Andra språk",
+    "extractTextWithHandy": "Extrahera text med Handy"
   },
   "sidebar": {
     "general": "Allmänt",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Starta dold",
         "description": "Starta i systemfältet utan att öppna fönstret."
+      },
+      "contextMenu": {
+        "label": "Visa i högerklicksmenyn",
+        "description": "Lägger till ”Extrahera text med Handy” i högerklicksmenyn för ljud- och videofiler.",
+        "macHint": "I Finder finns den under Snabbåtgärder. Saknas den väljer du Snabbåtgärder → Anpassa… och slår på den.",
+        "linuxHint": "Fungerar i GNOME Filer (under Skript), Dolphin, Nemo och Thunar."
       },
       "autostart": {
         "label": "Starta vid uppstart",

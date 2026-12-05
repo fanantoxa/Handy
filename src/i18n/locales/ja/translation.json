@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Secure Input でショートカットがブロック中",
     "language": "言語",
     "autoLanguage": "自動",
-    "otherLanguages": "その他の言語"
+    "otherLanguages": "その他の言語",
+    "extractTextWithHandy": "Handy でテキストを抽出"
   },
   "sidebar": {
     "general": "一般",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "非表示で起動",
         "description": "ウィンドウを開かずにシステムトレイに起動。"
+      },
+      "contextMenu": {
+        "label": "右クリックメニューに表示",
+        "description": "オーディオファイルとビデオファイルの右クリックメニューに「Handy でテキストを抽出」を追加します。",
+        "macHint": "Finder では「クイックアクション」にあります。見つからない場合は「クイックアクション」→「カスタマイズ…」でオンにしてください。",
+        "linuxHint": "GNOME ファイル（「スクリプト」内）、Dolphin、Nemo、Thunar で使えます。"
       },
       "autostart": {
         "label": "起動時に実行",

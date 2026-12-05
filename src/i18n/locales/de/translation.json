@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Tastenkürzel durch Secure Input blockiert",
     "language": "Sprache",
     "autoLanguage": "Automatisch",
-    "otherLanguages": "Weitere Sprachen"
+    "otherLanguages": "Weitere Sprachen",
+    "extractTextWithHandy": "Text mit Handy extrahieren"
   },
   "sidebar": {
     "general": "Allgemein",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Versteckt starten",
         "description": "In den Systembereich starten, ohne das Fenster zu öffnen."
+      },
+      "contextMenu": {
+        "label": "Im Kontextmenü anzeigen",
+        "description": "Fügt „Text mit Handy extrahieren“ zum Kontextmenü von Audio- und Videodateien hinzu.",
+        "macHint": "Im Finder steht es unter „Schnellaktionen“. Fehlt es, wähle „Schnellaktionen“ → „Anpassen …“ und aktiviere es.",
+        "linuxHint": "Funktioniert in GNOME Dateien (unter „Skripte“), Dolphin, Nemo und Thunar."
       },
       "autostart": {
         "label": "Beim Start ausführen",

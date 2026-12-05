@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Сочетания клавиш заблокированы Secure Input",
     "language": "Язык",
     "autoLanguage": "Авто",
-    "otherLanguages": "Другие языки"
+    "otherLanguages": "Другие языки",
+    "extractTextWithHandy": "Извлечь текст с помощью Handy"
   },
   "sidebar": {
     "general": "Общие",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Скрыть при запуске",
         "description": "Запускать в системный трей, не открывая окно."
+      },
+      "contextMenu": {
+        "label": "Показывать в контекстном меню",
+        "description": "Добавляет «Извлечь текст с помощью Handy» в контекстное меню аудио- и видеофайлов.",
+        "macHint": "В Finder это пункт в «Быстрых действиях». Если его нет, выберите «Быстрые действия» → «Настроить…» и включите его.",
+        "linuxHint": "Работает в GNOME Файлы (в разделе «Сценарии»), Dolphin, Nemo и Thunar."
       },
       "autostart": {
         "label": "Запускать при старте",

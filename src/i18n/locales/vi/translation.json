@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Phím tắt bị Secure Input chặn",
     "language": "Ngôn ngữ",
     "autoLanguage": "Tự động",
-    "otherLanguages": "Ngôn ngữ khác"
+    "otherLanguages": "Ngôn ngữ khác",
+    "extractTextWithHandy": "Trích xuất văn bản bằng Handy"
   },
   "sidebar": {
     "general": "Chung",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Khởi động ẩn",
         "description": "Khởi động vào khay hệ thống mà không mở cửa sổ."
+      },
+      "contextMenu": {
+        "label": "Hiện trong Menu Chuột Phải",
+        "description": "Thêm “Trích xuất văn bản bằng Handy” vào menu chuột phải của tệp âm thanh và video.",
+        "macHint": "Trong Finder, mục này nằm ở Tác vụ nhanh. Nếu không thấy, hãy chọn Tác vụ nhanh → Tùy chỉnh… và bật lên.",
+        "linuxHint": "Hoạt động trong GNOME Files (trong mục Tập lệnh), Dolphin, Nemo và Thunar."
       },
       "autostart": {
         "label": "Khởi động cùng hệ thống",

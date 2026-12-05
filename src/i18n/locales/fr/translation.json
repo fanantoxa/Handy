@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Raccourcis bloqués par Secure Input",
     "language": "Langue",
     "autoLanguage": "Automatique",
-    "otherLanguages": "Autres langues"
+    "otherLanguages": "Autres langues",
+    "extractTextWithHandy": "Extraire le texte avec Handy"
   },
   "sidebar": {
     "general": "Général",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Démarrer masqué",
         "description": "Lancer dans la barre système sans ouvrir la fenêtre."
+      },
+      "contextMenu": {
+        "label": "Afficher dans le menu contextuel",
+        "description": "Ajoute « Extraire le texte avec Handy » au menu contextuel des fichiers audio et vidéo.",
+        "macHint": "Dans le Finder, elle se trouve dans Actions rapides. Si elle n'y est pas, choisissez Actions rapides → Personnaliser… et activez-la.",
+        "linuxHint": "Fonctionne dans GNOME Fichiers (sous Scripts), Dolphin, Nemo et Thunar."
       },
       "autostart": {
         "label": "Lancer au démarrage",

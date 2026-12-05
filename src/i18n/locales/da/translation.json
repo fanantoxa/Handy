@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Genveje blokeret af Secure Input",
     "language": "Sprog",
     "autoLanguage": "Automatisk",
-    "otherLanguages": "Andre sprog"
+    "otherLanguages": "Andre sprog",
+    "extractTextWithHandy": "Udtræk tekst med Handy"
   },
   "sidebar": {
     "general": "Generelt",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Start skjult",
         "description": "Vis på meddelelsesområdet uden at åbne vinduet."
+      },
+      "contextMenu": {
+        "label": "Vis i højrekliksmenuen",
+        "description": "Tilføjer “Udtræk tekst med Handy” til højrekliksmenuen for lyd- og videofiler.",
+        "macHint": "I Finder findes den under Hurtige handlinger. Mangler den, så vælg Hurtige handlinger → Tilpas… og slå den til.",
+        "linuxHint": "Virker i GNOME Files (under Scripts), Dolphin, Nemo og Thunar."
       },
       "autostart": {
         "label": "Start ved opstart",

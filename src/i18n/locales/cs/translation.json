@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Zkratky blokuje Secure Input",
     "language": "Jazyk",
     "autoLanguage": "Automaticky",
-    "otherLanguages": "Další jazyky"
+    "otherLanguages": "Další jazyky",
+    "extractTextWithHandy": "Extrahovat text pomocí Handy"
   },
   "sidebar": {
     "general": "Obecné",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Spouštět skrytě",
         "description": "Spustit do systémové lišty bez otevření okna."
+      },
+      "contextMenu": {
+        "label": "Zobrazit v místní nabídce",
+        "description": "Přidá „Extrahovat text pomocí Handy“ do místní nabídky zvukových a video souborů.",
+        "macHint": "Ve Finderu je v Rychlých akcích. Pokud chybí, zvolte Rychlé akce → Přizpůsobit… a zapněte ji.",
+        "linuxHint": "Funguje v GNOME Files (v nabídce Skripty), Dolphinu, Nemu a Thunaru."
       },
       "autostart": {
         "label": "Spouštět při startu",

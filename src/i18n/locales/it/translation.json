@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Scorciatoie bloccate da Secure Input",
     "language": "Lingua",
     "autoLanguage": "Automatico",
-    "otherLanguages": "Altre lingue"
+    "otherLanguages": "Altre lingue",
+    "extractTextWithHandy": "Estrai testo con Handy"
   },
   "sidebar": {
     "general": "Generale",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Avvia in Background",
         "description": "Avvia l'applicazione in background senza aprire la finestra."
+      },
+      "contextMenu": {
+        "label": "Mostra nel menu contestuale",
+        "description": "Aggiunge «Estrai testo con Handy» al menu contestuale dei file audio e video.",
+        "macHint": "Nel Finder si trova in Azioni rapide. Se manca, scegli Azioni rapide → Personalizza… e attivala.",
+        "linuxHint": "Funziona in GNOME File (sotto Script), Dolphin, Nemo e Thunar."
       },
       "autostart": {
         "label": "Avvia all'Accensione",

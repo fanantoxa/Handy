@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ A Biztonságos bevitel letiltotta a billentyűparancsokat",
     "language": "Nyelv",
     "autoLanguage": "Automatikus",
-    "otherLanguages": "További nyelvek"
+    "otherLanguages": "További nyelvek",
+    "extractTextWithHandy": "Szöveg kinyerése a Handyvel"
   },
   "sidebar": {
     "general": "Általános",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Indítás rejtve",
         "description": "Indítás a tálcára, az ablak megnyitása nélkül."
+      },
+      "contextMenu": {
+        "label": "Megjelenítés a helyi menüben",
+        "description": "Hozzáadja a „Szöveg kinyerése a Handyvel” elemet a hang- és videofájlok helyi menüjéhez.",
+        "macHint": "A Finderben a Gyorsműveletek között található. Ha hiányzik, válaszd a Gyorsműveletek → Testreszabás… elemet, és kapcsold be.",
+        "linuxHint": "Működik a GNOME Fájlokban (a Parancsfájlok alatt), a Dolphinban, a Nemóban és a Thunarban."
       },
       "autostart": {
         "label": "Automatikus indítás",

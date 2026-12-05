@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ קיצורי המקשים חסומים על ידי Secure Input",
     "language": "שפה",
     "autoLanguage": "אוטומטי",
-    "otherLanguages": "שפות אחרות"
+    "otherLanguages": "שפות אחרות",
+    "extractTextWithHandy": "חילוץ טקסט עם Handy"
   },
   "sidebar": {
     "general": "כללי",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "התחל מוסתר",
         "description": "הפעל לתוך מגש המערכת בלי לפתוח את החלון."
+      },
+      "contextMenu": {
+        "label": "הצגה בתפריט הלחצן הימני",
+        "description": "מוסיף את „חילוץ טקסט עם Handy” לתפריט הלחצן הימני של קובצי שמע ווידאו.",
+        "macHint": "ב-Finder הפעולה נמצאת תחת ‘פעולות מהירות’. אם היא חסרה, בחרו ‘פעולות מהירות’ ← ‘התאמה אישית…’ והפעילו אותה.",
+        "linuxHint": "עובד ב-GNOME Files (תחת ‘סקריפטים’), Dolphin,‏ Nemo ו-Thunar."
       },
       "autostart": {
         "label": "הפעל עם עליית המערכת",

@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Skróty zablokowane przez Secure Input",
     "language": "Język",
     "autoLanguage": "Automatycznie",
-    "otherLanguages": "Inne języki"
+    "otherLanguages": "Inne języki",
+    "extractTextWithHandy": "Wyodrębnij tekst za pomocą Handy"
   },
   "sidebar": {
     "general": "Ogólne",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Uruchom ukryty",
         "description": "Uruchom w zasobniku systemowym bez otwierania okna."
+      },
+      "contextMenu": {
+        "label": "Pokaż w menu kontekstowym",
+        "description": "Dodaje „Wyodrębnij tekst za pomocą Handy” do menu kontekstowego plików audio i wideo.",
+        "macHint": "W Finderze znajdziesz to w Szybkich czynnościach. Jeśli tego brakuje, wybierz Szybkie czynności → Dostosuj… i włącz.",
+        "linuxHint": "Działa w GNOME Pliki (w menu Skrypty), Dolphinie, Nemo i Thunarze."
       },
       "autostart": {
         "label": "Uruchamiaj przy starcie",

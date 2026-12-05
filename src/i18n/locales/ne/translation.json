@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Secure Input ले सर्टकटहरू रोकेको छ",
     "language": "भाषा",
     "autoLanguage": "स्वतः",
-    "otherLanguages": "अन्य भाषाहरू"
+    "otherLanguages": "अन्य भाषाहरू",
+    "extractTextWithHandy": "Handy ले पाठ निकाल्नुहोस्"
   },
   "sidebar": {
     "general": "सामान्य",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "लुकेर सुरु गर्नुहोस्",
         "description": "विन्डो नखोली सिस्टम ट्रेमा सुरु गर्नुहोस्।"
+      },
+      "contextMenu": {
+        "label": "दायाँ-क्लिक मेनुमा देखाउनुहोस्",
+        "description": "अडियो र भिडियो फाइलहरूको दायाँ-क्लिक मेनुमा “Handy ले पाठ निकाल्नुहोस्” थप्छ।",
+        "macHint": "Finder मा यो क्विक एक्सनमा छ। नदेखिए क्विक एक्सन → अनुकूलन गर्नुहोस्… छानेर यसलाई सक्रिय गर्नुहोस्।",
+        "linuxHint": "GNOME Files (स्क्रिप्ट अन्तर्गत), Dolphin, Nemo र Thunar मा काम गर्छ।"
       },
       "autostart": {
         "label": "स्टार्टअपमा सुरु गर्नुहोस्",

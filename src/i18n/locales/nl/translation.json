@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Sneltoetsen geblokkeerd door Secure Input",
     "language": "Taal",
     "autoLanguage": "Automatisch",
-    "otherLanguages": "Andere talen"
+    "otherLanguages": "Andere talen",
+    "extractTextWithHandy": "Tekst extraheren met Handy"
   },
   "sidebar": {
     "general": "Algemeen",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Geminimaliseerd opstarten",
         "description": "Start op de achtergrond in het systeemvak zonder het hoofdvenster te openen."
+      },
+      "contextMenu": {
+        "label": "Tonen in contextmenu",
+        "description": "Voegt ‘Tekst extraheren met Handy’ toe aan het contextmenu van audio- en videobestanden.",
+        "macHint": "In de Finder staat het onder Snelle taken. Ontbreekt het, kies dan Snelle taken → Pas aan… en schakel het in.",
+        "linuxHint": "Werkt in GNOME Bestanden (onder Scripts), Dolphin, Nemo en Thunar."
       },
       "autostart": {
         "label": "Starten bij opstarten",

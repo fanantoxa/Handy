@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Бързите клавиши са блокирани от Secure Input",
     "language": "Език",
     "autoLanguage": "Автоматично",
-    "otherLanguages": "Други езици"
+    "otherLanguages": "Други езици",
+    "extractTextWithHandy": "Извличане на текст с Handy"
   },
   "sidebar": {
     "general": "Общи",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Стартиране скрито",
         "description": "Стартиране в системната област без отваряне на прозореца."
+      },
+      "contextMenu": {
+        "label": "Показване в контекстното меню",
+        "description": "Добавя „Извличане на текст с Handy“ към контекстното меню на аудио и видео файлове.",
+        "macHint": "Във Finder е в „Бързи действия“. Ако липсва, изберете „Бързи действия“ → „Персонализиране…“ и го включете.",
+        "linuxHint": "Работи в GNOME Files (в „Скриптове“), Dolphin, Nemo и Thunar."
       },
       "autostart": {
         "label": "Стартиране със системата",

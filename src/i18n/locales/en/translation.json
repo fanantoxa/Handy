@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Shortcuts blocked by Secure Input",
     "language": "Language",
     "autoLanguage": "Auto",
-    "otherLanguages": "Other Languages"
+    "otherLanguages": "Other Languages",
+    "extractTextWithHandy": "Extract text with Handy"
   },
   "sidebar": {
     "general": "General",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Start Hidden",
         "description": "Launch to system tray without opening the window."
+      },
+      "contextMenu": {
+        "label": "Show in Right-Click Menu",
+        "description": "Adds “Extract text with Handy” to the right-click menu of audio and video files.",
+        "macHint": "In Finder it's under Quick Actions. If it's missing, choose Quick Actions → Customize… and turn it on.",
+        "linuxHint": "Works in GNOME Files (under Scripts), Dolphin, Nemo and Thunar."
       },
       "autostart": {
         "label": "Launch on Startup",

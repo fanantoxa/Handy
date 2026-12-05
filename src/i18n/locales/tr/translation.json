@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ Kısayollar Secure Input tarafından engelleniyor",
     "language": "Dil",
     "autoLanguage": "Otomatik",
-    "otherLanguages": "Diğer Diller"
+    "otherLanguages": "Diğer Diller",
+    "extractTextWithHandy": "Handy ile metni çıkar"
   },
   "sidebar": {
     "general": "Genel",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "Gizli Başlat",
         "description": "Pencereyi açmadan sistem tepsisinde başlatır."
+      },
+      "contextMenu": {
+        "label": "Sağ Tık Menüsünde Göster",
+        "description": "Ses ve video dosyalarının sağ tık menüsüne “Handy ile metni çıkar” öğesini ekler.",
+        "macHint": "Finder'da Hızlı Eylemler altındadır. Yoksa Hızlı Eylemler → Özelleştir… seçeneğini seçip açın.",
+        "linuxHint": "GNOME Dosyalar (Betikler altında), Dolphin, Nemo ve Thunar'da çalışır."
       },
       "autostart": {
         "label": "Başlangıçta Çalıştır",

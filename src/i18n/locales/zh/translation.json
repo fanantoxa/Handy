@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ 快捷键被 Secure Input 阻止",
     "language": "语言",
     "autoLanguage": "自动",
-    "otherLanguages": "其他语言"
+    "otherLanguages": "其他语言",
+    "extractTextWithHandy": "用 Handy 提取文字"
   },
   "sidebar": {
     "general": "通用",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "隐藏启动",
         "description": "启动到系统托盘而不打开窗口。"
+      },
+      "contextMenu": {
+        "label": "在右键菜单中显示",
+        "description": "在音频和视频文件的右键菜单中添加“用 Handy 提取文字”。",
+        "macHint": "在访达中，它位于“快速操作”下。如果找不到，请选择“快速操作”→“自定…”并将其开启。",
+        "linuxHint": "适用于 GNOME 文件（位于“脚本”下）、Dolphin、Nemo 和 Thunar。"
       },
       "autostart": {
         "label": "开机启动",

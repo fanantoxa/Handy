@@ -10,7 +10,8 @@
     "secureInputWarning": "⚠ ปุ่มลัดถูกบล็อกโดย Secure Input",
     "language": "ภาษา",
     "autoLanguage": "อัตโนมัติ",
-    "otherLanguages": "ภาษาอื่น"
+    "otherLanguages": "ภาษาอื่น",
+    "extractTextWithHandy": "ดึงข้อความด้วย Handy"
   },
   "sidebar": {
     "general": "ทั่วไป",
@@ -497,6 +498,12 @@
       "startHidden": {
         "label": "เริ่มแบบซ่อนหน้าต่าง",
         "description": "เริ่มทำงานในถาดระบบโดยไม่แสดงหน้าต่าง"
+      },
+      "contextMenu": {
+        "label": "แสดงในเมนูคลิกขวา",
+        "description": "เพิ่ม “ดึงข้อความด้วย Handy” ลงในเมนูคลิกขวาของไฟล์เสียงและวิดีโอ",
+        "macHint": "ใน Finder จะอยู่ใน การทำงานด่วน หากไม่พบ ให้เลือก การทำงานด่วน → กำหนดเอง… แล้วเปิดใช้",
+        "linuxHint": "ใช้ได้ใน GNOME Files (ในเมนูสคริปต์), Dolphin, Nemo และ Thunar"
       },
       "autostart": {
         "label": "เปิดอัตโนมัติเมื่อเริ่มระบบ",
